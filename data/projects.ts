@@ -12,6 +12,16 @@ export type Project = {
 
 export const projects: Project[] = [
   {
+    title: "Rezumo",
+    type: "AI CV Assistant / Full Stack",
+    description:
+      "An AI-powered CV app that helps tailor your CV to each job description. Built with an Angular frontend and a Spring Boot backend.",
+    tools: ["Angular", "Spring Boot", "PostgreSQL", "AI"],
+    github: "https://github.com/rayan9brx/ai-application-assistant",
+    live: "https://rezumo.eu",
+    image: "/projects/rezumo.png",
+  },
+  {
     title: "Restaurant Website",
     type: "Restaurant Platform / Full Stack",
     description:
@@ -37,15 +47,6 @@ export const projects: Project[] = [
     ],
     github: "https://github.com/rayan9brx/conduit-realworld-blog-platform",
     image: "/projects/conduit.png",
-  },
-  {
-    title: "King's Last Castle",
-    type: "Game / C# and MonoGame",
-    description:
-      "A tower-defense game focused on object-oriented game logic, enemy waves, towers, rendering and game-state management.",
-    tools: ["C#", ".NET", "MonoGame", "Object-Oriented Programming"],
-    github: "https://github.com/rayan9brx/kings-last-castle-monogame",
-    image: "/projects/castle.png",
   },
   {
     title: "Finance Tracker",
