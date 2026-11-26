@@ -3,7 +3,9 @@ import path from "node:path";
 import Image from "next/image";
 import { MdNorthEast } from "react-icons/md";
 import { HiOutlineCodeBracket } from "react-icons/hi2";
+import { FaGithub } from "react-icons/fa";
 import { projects, type Project } from "@/data/projects";
+import { contact } from "@/data/contact";
 import Reveal from "@/components/Reveal";
 
 /** True when the image file exists in public/, so a missing file never shows a broken image. */
@@ -207,9 +209,25 @@ export default function Work() {
   return (
     <section id="work" aria-labelledby="work-heading" className="mx-auto w-full max-w-6xl px-6 py-24">
       <Reveal className="mb-12">
-        <h2 id="work-heading" className="text-4xl font-bold tracking-tight sm:text-5xl">
-          My <span className="text-accent">Projects</span>
-        </h2>
+        <div className="flex flex-col items-start gap-4 sm:flex-row sm:items-center sm:justify-between">
+          <h2 id="work-heading" className="text-4xl font-bold tracking-tight sm:text-5xl">
+            My <span className="text-accent">Projects</span>
+          </h2>
+          <a
+            href={contact.github}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Open my GitHub profile"
+            className="group/gh inline-flex shrink-0 items-center gap-2 rounded-full border border-border px-4 py-2 text-sm font-medium text-muted transition-colors hover:border-accent hover:text-accent focus-visible:border-accent focus-visible:text-accent focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+          >
+            <FaGithub aria-hidden className="text-base" />
+            GitHub
+            <MdNorthEast
+              aria-hidden
+              className="text-sm transition-transform duration-200 group-hover/gh:-translate-y-0.5 group-hover/gh:translate-x-0.5 group-focus-visible/gh:-translate-y-0.5 group-focus-visible/gh:translate-x-0.5 motion-reduce:transition-none motion-reduce:group-hover/gh:translate-x-0 motion-reduce:group-hover/gh:translate-y-0 motion-reduce:group-focus-visible/gh:translate-x-0 motion-reduce:group-focus-visible/gh:translate-y-0"
+            />
+          </a>
+        </div>
         <p className="mt-3 max-w-2xl text-muted">
           A selection of things I have built, from full-stack web apps to tools powered by AI.
         </p>
